@@ -5,7 +5,8 @@
 │── /public/             (Frontend - Exposed to the User)
 │    ├── /assets/        (Static files like CSS, JS, images)
 │    │    ├── /css/      (Stylesheets)
-│    │    │    ├── style.css
+│    │    │    ├── input.css
+│    │    │    ├── output.css
 │    │    ├── /js/       (JavaScript files)
 │    │    │    ├── script.js
 │    │    ├── /images/   (Images and media files)
@@ -17,8 +18,6 @@
 │    ├── /database/      (Database connection, migrations)
 │    │    ├── db_connect.php  (Database connection file)
 │    ├── /includes/      (Reusable backend scripts)
-│    │    ├── auth.php   (User authentication logic)
-│    │    ├── functions.php  (Helper functions)
 │    ├── process_login.php   (Handles login form submission)
 │    ├── process_register.php (Handles registration form submission)
 │── /config/             (Configuration files)

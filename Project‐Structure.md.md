@@ -1,14 +1,13 @@
 # 📄 General Project Structure 
 
 ```text
-/xampp/htdocs/ca2-project/  (Main Project Folder)
+/xampp/htdocs/ca2_project/  (Main Project Folder)
 │── /public/             (Frontend - Exposed to the User)
 │    ├── /assets/        (Static files like CSS, JS, images)
 │    │    ├── /css/      (Stylesheets)
 │    │    │    ├── input.css
 │    │    │    ├── output.css
 │    │    ├── /js/       (JavaScript files)
-│    │    │    ├── script.js
 │    │    ├── /images/   (Images and media files)
 │    ├── index.php       (Public homepage)
 │    ├── login.php       (Login form - frontend part)

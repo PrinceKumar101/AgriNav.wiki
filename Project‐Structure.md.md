@@ -1,5 +1,5 @@
 # 📄 General Project Structure 
-## This is a general structure can be modified later 
+## This is a general structure this can be modified later 
 
 ```text
 /xampp/htdocs/ca2_project/  (Main Project Folder)

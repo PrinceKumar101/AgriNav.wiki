@@ -10,15 +10,11 @@ Each teammate must set up Git on their machine.
 cd C:\xampp\htdocs
 mkdir ca2_project
 cd ca2_project
-git clone https://github.com/PrinceKumar101/ca2_project.git .
+git clone https://github.com/PrinceKumar101/ca2_project.git 
+npm install
+npm run dev (To start your script for Tailwind css)
 ```
-#### For Linux 🐧
-```sh
-cd /opt/lampp/htdocs
-mkdir ca2_project
-cd ca2_project
-git clone https://github.com/PrinceKumar101/ca2_project.git .
-```
+
 
 ### Step 2: Set Your Name and Email (Git needs this for commits)
 ```sh

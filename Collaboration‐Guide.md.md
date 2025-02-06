@@ -8,9 +8,8 @@ Each teammate must set up Git on their machine.
 #### For Windows (Xampp is installed in C:\xampp)
 ```sh
 cd C:\xampp\htdocs
-mkdir ca2_project
-cd ca2_project
 git clone https://github.com/PrinceKumar101/ca2_project.git 
+cd ca2_project
 npm install
 npm run dev (To start your script for Tailwind css)
 ```

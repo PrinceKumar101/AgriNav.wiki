@@ -15,7 +15,6 @@ npm install
 npm run dev (To start your script for Tailwind css)
 ```
 
-## If only needed
 ### Step 2: Set Your Name and Email (Git needs this for commits)
 ```sh
 git config --global user.name "Your Name"

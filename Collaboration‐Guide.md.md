@@ -5,12 +5,15 @@
 Each teammate must set up Git on their machine.
 
 ### Step 1: Create a project folder and clone the Repository (Only do this once)
-#### For Windows (Xampp is installed in C:\xampp)
+#### Xampp should be installed in C:\xampp
+#### Composer should be installed
 ```sh
 cd C:\xampp\htdocs
 git clone https://github.com/PrinceKumar101/ca2_project.git 
 cd ca2_project
 npm install
+compass install
+touch .env (Or just create a file .env in root directory)
 npm run dev (To start your script for Tailwind css)
 "<link href="./assets/css/output.css" rel="stylesheet">" must add this line inside your files to use
  tailwind css this path is relative to index.php must adjust according to file location

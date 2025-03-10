@@ -140,20 +140,19 @@ git push origin feature-branch-name
 
 ## 8️⃣ Quick Command Cheat Sheet
 
-| Action                        | Command                                       |
-|-------------------------------|-----------------------------------------------|
-| Clone repo                    | `git clone <repo-url>`                        |
-| Create branch                 | `git checkout -b branch-name`                 |
-| Switch branch                 | `git checkout branch-name`                    |
-| Add files                     | `git add .`                                   |
-| Commit changes                | `git commit -m "message"`                     |
-| Push branch                   | `git push origin branch-name`                 |
-| Pull latest `main`            | `git checkout main && git pull origin main`   |
-| Merge `main` into your branch | `git checkout feature-branch && git merge main`|
-| Delete local branch           | `git branch -d branch-name`                   |
-| Delete remote branch          | `git push origin --delete branch-name`        |
-|Stash the changes without commit      |`git stash`                                    |
-|Bring back stashed changes to branch| `git stash pop`|
-|put Untracked files also to stash|`git stash -u`|
- 
-
+| Action                           | Command                                         |
+|----------------------------------|-------------------------------------------------|
+| **Clone repo**                   | `git clone <repo-url>`                          |
+| **Create branch**                | `git checkout -b branch-name`                   |
+| **Switch branch**                | `git checkout branch-name`                      |
+| **Add files**                    | `git add .`                                     |
+| **Commit changes**               | `git commit -m "message"`                       |
+| **Push branch**                  | `git push origin branch-name`                   |
+| **Pull latest `main`**           | `git checkout main && git pull origin main`     |
+| **Merge `main` into your branch**| `git checkout feature-branch && git merge main` |
+| **Delete local branch**          | `git branch -d branch-name`                     |
+| **Delete remote branch**         | `git push origin --delete branch-name`          |
+| **Stash changes without commit** | `git stash`                                     |
+| **Bring back stashed changes**   | `git stash pop`                                 |
+| **Stash untracked files**        | `git stash -u`                                  |
+| **Apply specific stash with current changes**         | `git stash apply`                               |

@@ -152,4 +152,6 @@ git push origin feature-branch-name
 | Merge `main` into your branch | `git checkout feature-branch && git merge main`|
 | Delete local branch           | `git branch -d branch-name`                   |
 | Delete remote branch          | `git push origin --delete branch-name`        |
+|Stash the changes without      |`git stash`                                    |
+ commit
 

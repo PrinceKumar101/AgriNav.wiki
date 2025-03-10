@@ -153,5 +153,7 @@ git push origin feature-branch-name
 | Delete local branch           | `git branch -d branch-name`                   |
 | Delete remote branch          | `git push origin --delete branch-name`        |
 |Stash the changes without commit      |`git stash`                                    |
+|Bring back stashed changes to branch| `git stash pop`|
+|put Untracked files also to stash|`git stash -u`|
  
 

@@ -156,4 +156,3 @@ git push origin feature-branch-name
 | **Bring back stashed changes**   | `git stash pop`                                 |
 | **Stash untracked files**        | `git stash -u`                                  |
 | **Apply specific stash with current changes**         | `git stash apply`                               |
-| **hello there|huu
